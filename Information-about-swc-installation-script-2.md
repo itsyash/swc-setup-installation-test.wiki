@@ -8,7 +8,7 @@ So basically, the dependencies are divided into various classes with a hierarchy
 |---swc_installation_test_2_py.CommandDependency  
 |------swc_installation_test_2_py.EasyInstallDependency  
 |------swc_installation_test_2_py.MakeDependency  
-|------swc_installation_test_2_py.PathCommandDependency  
+|------swc_installation_test_2_py.VersionPlistCommandDependency  
 |---swc_installation_test_2_py.PythonDependency  
 |---swc_installation_test_2_py.PythonPackageDependency  
 |------swc_installation_test_2_py.MercurialPythonPackage  
